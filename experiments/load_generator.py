@@ -22,7 +22,7 @@ phases = [
 
 
 def upload_image(image_name):
-    s3.upload_file(image_path, bucket_name, image_name)
+    s3_instance.upload_file(image_path, bucket_name, image_name)
 
 
 def run_experiment():
