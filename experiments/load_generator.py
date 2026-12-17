@@ -5,7 +5,7 @@ from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from concurrent.futures import ThreadPoolExecutor
 
-s3 = boto3.client("s3", region_name="us-east-1")
+s3_instance = boto3.client("s3", region_name="us-east-1")
 
 bucket_name = "final-proj-input-grp9"
 image_path = "images/sample.jpg"
